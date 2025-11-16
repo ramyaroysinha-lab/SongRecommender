@@ -1,0 +1,8 @@
+opencv-python
+deepface
+streamlit
+numpy
+pandas
+spotipy
+webbrowser-*
+

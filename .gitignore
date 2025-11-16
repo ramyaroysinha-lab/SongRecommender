@@ -1,0 +1,10 @@
+venv/
+venv310/
+venv311/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+*.dylib
